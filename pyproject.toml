@@ -1,0 +1,15 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "greenlet==3.1.1",
+    "ipykernel>=6.31.0",
+    "langchain>=0.3.30",
+    "langchain-community>=0.3.31",
+    "langchain-core>=0.3.86",
+    "pymupdf>=1.26.5",
+    "pypdf>=6.12.0",
+]

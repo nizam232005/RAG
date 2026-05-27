@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables (API keys!)
+.env
+
+# Vector store data (binary, large)
+data/vector_store*/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# UV lock file
+uv.lock

@@ -1,0 +1,10 @@
+python is a high-level programming language
+             created by Guido van Rossum and first released in 1991. It emphasizes code readability and simplicity, making it a popular choice for beginners and experienced developers alike. Python supports multiple programming paradigms, including procedural, object-oriented, and functional programming. It has a large standard library and a vibrant ecosystem of third-party packages, making it suitable for a wide range of applications, from web development to data science and artificial intelligence.
+             key features:
+             1. Easy to Learn and Use: Python's simple syntax and readability make it an excellent choice for beginners.
+             2. Versatility: Python can be used for web development, data analysis, machine learning, automation, and more.
+             3. Large Standard Library: Python comes with a vast standard library that provides modules and functions for various tasks, reducing the need for external libraries.
+             4. Community Support: Python has a large and active community that contributes to its development and provides support through forums, tutorials, and documentation.
+             
+             Overall, Python's simplicity, versatility, and strong community support have contributed to its widespread adoption and popularity in the programming world.   
+             
